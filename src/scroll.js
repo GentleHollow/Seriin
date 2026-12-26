@@ -435,8 +435,8 @@ export function initScroll(sceneContext) {
       animProxy,
       {
         spinY: Math.PI * 2,
-        ease: 'none',
-        duration: 28,
+        ease: 'sine.inOut',
+        duration: 54,
       },
       46
     )
@@ -459,8 +459,7 @@ export function initScroll(sceneContext) {
         ],
       },
       75
-    )
-    .to({}, { duration: 10 }, 90);
+    );
 
   let targetProgress = 0;
   let smoothProgress = 0;
@@ -499,8 +498,8 @@ export function initScroll(sceneContext) {
           snapTo: CONFIG.SNAP_POINTS,
           directional: true,
           inertia: false,
-          delay: 0.18,
-          duration: { min: 0.45, max: 0.9 },
+          delay: 0.2,
+          duration: { min: 0.75, max: 1.45 },
           ease: 'sine.inOut',
         },
     onUpdate: (self) => {
@@ -796,7 +795,7 @@ export function initScroll(sceneContext) {
     if (prefersReducedMotion) {
       smoothProgress = targetProgress;
     } else {
-      const scrollAlpha = 1 - Math.exp(-12 * dt);
+      const scrollAlpha = 1 - Math.exp(-6.5 * dt);
       smoothProgress += (targetProgress - smoothProgress) * scrollAlpha;
       if (Math.abs(targetProgress - smoothProgress) < 0.00005) {
         smoothProgress = targetProgress;
