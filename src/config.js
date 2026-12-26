@@ -1,0 +1,113 @@
+import * as THREE from 'three';
+
+export const CONFIG = {
+  INVERT_CASING: true,
+  ENABLE_BULLET_SHEEN: true,
+  SCROLL_HEIGHT_SVH: 500,
+  BULLET_HIDDEN_Y: -0.395,
+  BULLET_EXTENDED_Y: -0.085,
+  INNER_PLUG_HIDE_Y: -0.392,
+  MODEL_PIVOT_Y: -0.5,
+
+  CLOSED_MID_Y_OFFSET: 0.19,
+  OPEN_MID_Y_OFFSET: 0.0425,
+  OPEN_HEIGHT: 0.915,
+  CLOSED_WIDTH: 0.22,
+
+  SNAP_POINTS: [0, 0.22, 0.44, 0.66, 1],
+
+  SLIDES: [
+    { stop: 0, label: 'Closed', num: '01' },
+    { stop: 0.22, label: 'Twist', num: '02' },
+    { stop: 0.44, label: 'Craft', num: '03' },
+    { stop: 0.66, label: 'Bevel', num: '04' },
+    { stop: 1, label: 'Shades', num: '05' },
+  ],
+
+  NAV_SLIDE_INDEX: {
+    hero: 0,
+    craft: 2,
+    shades: 4,
+  },
+
+  COLORS: {
+    dark: {
+      bg: new THREE.Color('#0B0B0C'),
+      text: new THREE.Color('#F2EFEA'),
+      muted: new THREE.Color('#9A958E'),
+      accent: new THREE.Color('#C9B79C'),
+      bullet: new THREE.Color('#7D1F2D'),
+      bulletSheen: new THREE.Color('#B54857'),
+      casing: new THREE.Color('#E8CA94'),
+      collar: new THREE.Color('#060608'),
+      innerPlug: new THREE.Color('#0A0A0B'),
+      keyLight: new THREE.Color('#FFF7F0'),
+      rimLight: new THREE.Color('#F0DEC5'),
+      ambientLight: new THREE.Color('#FFFFFF'),
+      envIntensity: 0.88,
+    },
+    light: {
+      bg: new THREE.Color('#F4EFEA'),
+      text: new THREE.Color('#141416'),
+      muted: new THREE.Color('#6E655D'),
+      accent: new THREE.Color('#6B5A45'),
+      bullet: new THREE.Color('#3F0B16'),
+      bulletSheen: new THREE.Color('#7A2034'),
+      casing: new THREE.Color('#1C1C20'),
+      collar: new THREE.Color('#D4B475'),
+      innerPlug: new THREE.Color('#0A0A0B'),
+      keyLight: new THREE.Color('#FFFFFF'),
+      rimLight: new THREE.Color('#D8DEE8'),
+      ambientLight: new THREE.Color('#FFFFFF'),
+      envIntensity: 0.95,
+    },
+  },
+
+  BULLET_DARK_PBR: {
+    roughness: 0.42,
+    clearcoat: 0.18,
+    clearcoatRoughness: 0.28,
+    sheen: 0.15,
+    sheenRoughness: 0.65,
+    envMapIntensity: 0.42,
+  },
+
+  SHADES: {
+    'No. 01': {
+      name: 'Velvet Rosewood',
+      finish: 'Satin Finish',
+      mood: 'Warm Rosewood',
+      color: '#7D1F2D',
+      sheenColor: '#B54857',
+      roughness: 0.42,
+      clearcoat: 0.18,
+      clearcoatRoughness: 0.28,
+      sheen: 0.15,
+      sheenRoughness: 0.65,
+    },
+    'No. 02': {
+      name: 'Oxblood Velvet',
+      finish: 'Velvet Matte',
+      mood: 'Deep Burgundy',
+      color: '#3F0B16',
+      sheenColor: '#7A2034',
+      roughness: 0.46,
+      clearcoat: 0.15,
+      clearcoatRoughness: 0.3,
+      sheen: 0.12,
+      sheenRoughness: 0.7,
+    },
+    'No. 03': {
+      name: 'Classic Crimson',
+      finish: 'Luminous Satin',
+      mood: 'True Crimson',
+      color: '#9E141E',
+      sheenColor: '#D4424E',
+      roughness: 0.38,
+      clearcoat: 0.22,
+      clearcoatRoughness: 0.24,
+      sheen: 0.16,
+      sheenRoughness: 0.6,
+    },
+  },
+};
