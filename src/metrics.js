@@ -56,6 +56,28 @@ export function computeHeroMetrics(camera) {
 
   const restScale = Math.min(rawRestScale, maxRestScaleByHeight, Math.max(maxRestScaleByWidth, 0.5));
 
+  const openHeroScale = isMobile ? Math.min(heroScale, visibleHeight * 0.48) : heroScale;
+  const openHeroMidY = isMobile ? 0.15 * visibleHeight : 0;
+  const shadesScale = isMobile ? Math.min(restScale, visibleHeight * 0.35) : restScale;
+  const shadesY = isMobile
+    ? 0.21 * visibleHeight + CONFIG.OPEN_MID_Y_OFFSET * shadesScale
+    : restY;
+
+  return {
+    profileName,
+    visibleHeight,
+    visibleWidth,
+    effectiveWidth,
+    heroScale,
+    restX,
+    restY,
+    restScale,
+    tiltAngle,
+    openHeroScale,
+    openHeroMidY,
+    shadesScale,
+    shadesY,
+  };
   return {
     profileName,
     visibleHeight,

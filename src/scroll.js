@@ -213,10 +213,14 @@ export function initScroll(sceneContext) {
       bulletT
     );
 
-    const currentScale = THREE.MathUtils.lerp(metrics.heroScale, metrics.restScale, animProxy.travel);
-    const heroCenterY = openMidY * metrics.heroScale;
+    const startScale = THREE.MathUtils.lerp(metrics.heroScale, metrics.openHeroScale, bulletT);
+    const baseScale = THREE.MathUtils.lerp(startScale, metrics.restScale, animProxy.travel);
+    const currentScale = THREE.MathUtils.lerp(baseScale, metrics.shadesScale, animProxy.inv);
+
+    const heroCenterY = openMidY * startScale + metrics.openHeroMidY * bulletT;
+    const basePosY = THREE.MathUtils.lerp(heroCenterY, metrics.restY, animProxy.travel);
+    const currentPosY = THREE.MathUtils.lerp(basePosY, metrics.shadesY, animProxy.inv);
     const currentPosX = THREE.MathUtils.lerp(0, metrics.restX, animProxy.travel);
-    const currentPosY = THREE.MathUtils.lerp(heroCenterY, metrics.restY, animProxy.travel);
 
     if (bulletNode) {
       bulletNode.position.y = animProxy.bulletY;

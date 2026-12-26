@@ -195,35 +195,35 @@
 
       <div
         id="shades-copy"
-        class="stage-copy absolute inset-0 flex flex-col justify-end md:justify-between pl-8 pr-12 sm:pr-16 md:px-16 pb-10 md:py-24 gap-8"
+        class="stage-copy absolute inset-0 flex flex-col justify-end md:justify-between pl-6 pr-11 sm:pl-8 sm:pr-16 md:px-16 pb-7 sm:pb-10 md:py-24 gap-4 sm:gap-8"
         style="opacity: 0; visibility: hidden; transform: translate3d(0, 24px, 0); pointer-events: none"
       >
         <div class="max-w-md md:mt-auto md:mb-10">
           <span
-            class="text-xs uppercase tracking-[0.3em] mb-3 block"
+            class="text-[10px] sm:text-xs uppercase tracking-[0.28em] sm:tracking-[0.3em] mb-2 sm:mb-3 block"
             style="color: var(--muted-color)"
           >
             Same Form. Darker Mood.
           </span>
-          <h2 class="font-serif font-light tracking-wide mb-4 italic leading-tight">
+          <h2 class="font-serif font-light tracking-wide mb-2 sm:mb-4 italic leading-tight">
             Velvet Resonance
           </h2>
           <p
             id="shade-meta"
-            class="text-xs uppercase tracking-[0.22em] mb-4 font-medium"
+            class="text-[11px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.22em] mb-2 sm:mb-4 font-medium"
             style="color: var(--accent-color)"
           >
             No. 02 · Velvet Matte · Deep Burgundy
           </p>
           <p
-            class="text-sm font-light tracking-wider leading-relaxed"
+            class="text-xs sm:text-sm font-light tracking-wider leading-relaxed"
             style="color: var(--muted-color)"
           >
-            Transitioning into Warm Alabaster and deep Oxblood tones. Select a shade below — or press 1, 2, 3 — to preview the collection.
+            Transitioning into Warm Alabaster and deep Oxblood tones. Select a shade below<span class="hidden sm:inline"> — or press 1, 2, 3 —</span> to preview the collection.
           </p>
         </div>
 
-        <div class="flex flex-col gap-3">
+        <div class="flex flex-col gap-2 sm:gap-3">
           <span
             class="text-[10px] uppercase tracking-[0.26em] font-medium"
             style="color: var(--muted-color)"
@@ -231,14 +231,14 @@
             Select a shade
           </span>
 
-          <div id="shade-picker" class="flex flex-wrap items-center gap-2.5 sm:gap-3">
+          <div id="shade-picker" class="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
             <button
               type="button"
-              class="shade-btn magnetic-el group flex items-center gap-2.5 text-left focus:outline-none"
+              class="shade-btn magnetic-el group flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 text-center sm:text-left focus:outline-none"
               data-shade="No. 01"
               aria-pressed="false"
             >
-              <span class="swatch-ring w-9 h-9 rounded-full flex items-center justify-center shrink-0">
+              <span class="swatch-ring w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center shrink-0">
                 <span class="w-full h-full rounded-full bg-[#7D1F2D]"></span>
                 <span class="swatch-check" aria-hidden="true">
                   <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -246,7 +246,7 @@
                   </svg>
                 </span>
               </span>
-              <span class="text-[11px] sm:text-xs uppercase tracking-[0.18em] font-light leading-tight">
+              <span class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] font-light leading-tight">
                 <span class="block" style="color: var(--muted-color)">No. 01</span>
                 <span class="font-medium">Velvet Rosewood</span>
               </span>
@@ -255,11 +255,11 @@
 
             <button
               type="button"
-              class="shade-btn magnetic-el active group flex items-center gap-2.5 text-left focus:outline-none"
+              class="shade-btn magnetic-el active group flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 text-center sm:text-left focus:outline-none"
               data-shade="No. 02"
               aria-pressed="true"
             >
-              <span class="swatch-ring w-9 h-9 rounded-full flex items-center justify-center shrink-0">
+              <span class="swatch-ring w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center shrink-0">
                 <span class="w-full h-full rounded-full bg-[#3F0B16]"></span>
                 <span class="swatch-check" aria-hidden="true">
                   <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -267,7 +267,7 @@
                   </svg>
                 </span>
               </span>
-              <span class="text-[11px] sm:text-xs uppercase tracking-[0.18em] font-light leading-tight">
+              <span class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] font-light leading-tight">
                 <span class="block" style="color: var(--muted-color)">No. 02</span>
                 <span class="font-medium">Oxblood Velvet</span>
               </span>
@@ -276,11 +276,11 @@
 
             <button
               type="button"
-              class="shade-btn magnetic-el group flex items-center gap-2.5 text-left focus:outline-none"
+              class="shade-btn magnetic-el group flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 text-center sm:text-left focus:outline-none"
               data-shade="No. 03"
               aria-pressed="false"
             >
-              <span class="swatch-ring w-9 h-9 rounded-full flex items-center justify-center shrink-0">
+              <span class="swatch-ring w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center shrink-0">
                 <span class="w-full h-full rounded-full bg-[#9E141E]"></span>
                 <span class="swatch-check" aria-hidden="true">
                   <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -288,7 +288,7 @@
                   </svg>
                 </span>
               </span>
-              <span class="text-[11px] sm:text-xs uppercase tracking-[0.18em] font-light leading-tight">
+              <span class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] font-light leading-tight">
                 <span class="block" style="color: var(--muted-color)">No. 03</span>
                 <span class="font-medium">Classic Crimson</span>
               </span>
